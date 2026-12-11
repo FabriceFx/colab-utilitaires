@@ -1,0 +1,9 @@
+last_name,first_name,email,city
+Smith,John,john.smith@example.com,Leeds
+Jones,Mary,mary.jones@example.com,York
+SMITH,John, John.Smith@example.com,Leeds
+Taylor,Paul,,Bath
+Brown,Lucy,lucy.brown@example.com,Hull
+Wilson,Sam,,Ely
+jones,mary,MARY.JONES@example.com ,York
+Davies,Ann,ann@example.com,Wells
